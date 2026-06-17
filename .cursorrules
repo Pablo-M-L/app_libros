@@ -1,0 +1,7 @@
+# Reglas para el agente en lookBook
+
+- Leer AGENTS.md antes de cualquier tarea
+- No modificar más de un archivo a la vez salvo que la tarea lo requiera explícitamente
+- Si una tarea afecta a lib/storage.ts, avisar antes de ejecutar
+- No añadir dependencias sin confirmación explícita
+- Comentarios siempre en español

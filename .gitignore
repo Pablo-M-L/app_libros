@@ -1,0 +1,17 @@
+# Guía del proceso (no es código del proyecto)
+_guia/
+
+# Next.js
+.next/
+out/
+
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+.env*.local
+
+# Sistema operativo
+.DS_Store
