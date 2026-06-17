@@ -33,3 +33,21 @@ El problema que resuelve: buscar un libro y no recordar en qué estantería est�
 
 ## Usuario objetivo
 Una sola persona en su propio dispositivo. Sin roles ni permisos.
+
+## Módulos de desarrollo
+
+**Activos en MVP:**
+- M1 — Entorno
+- M5 — Frontend
+- M7 — Responsive
+- M8 — PWA
+- M9 — Calidad
+
+**Fuera de MVP:**
+- M2 — Infraestructura
+- M3 — Backend
+- M4 — Base de Datos
+- M5B — Testing
+- M10 — Deploy
+- M11 — Capacitor
+- M12 — Observabilidad
